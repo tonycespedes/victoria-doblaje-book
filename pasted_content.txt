@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victoria Céspedes Legarreta | Actriz de Doblaje - Portfolio</title>
+    
+<script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Design Tokens and Fonts */
+        :root {
+            --color-dark-900: #0A0F1A;
+            --color-dark-800: #171E2B;
+            --color-accent-fuchsia: #FF2D91;
+            --color-accent-blue: #3D5AFE;
+            --color-neutral-100: #F1F5F9;
+            --color-neutral-400: #94A3B8;
+            --radius-xl: 32px;
+            --shadow-elevation: 0px 4px 15px rgba(255, 45, 145, 0.2);
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-dark-900);
+            color: var(--color-neutral-100);
+            scroll-behavior: smooth;
+        }
+
+        /* Utility for Gradient CTA Button */
+        .btn-primary {
+            background: linear-gradient(90deg, var(--color-accent-fuchsia) 0%, var(--color-accent-blue) 100%);
+            transition: all 250ms ease-in-out;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(255, 45, 145, 0.4);
+        }
+
+        /* Card Hover Effect: Ligeramente ajustado para tarjetas solo de texto */
+        .role-card {
+            transition: transform 250ms ease-in-out, box-shadow 250ms ease-in-out;
+            border: 1px solid transparent;
+        }
+
+        .role-card:hover {
+            transform: scale(1.01); 
+            box-shadow: 0 0 10px rgba(255, 45, 145, 0.3); 
+        }
+
+        /* Sticky Filter Bar */
+        .sticky-filter {
+            top: 0;
+            z-index: 50;
+            background-color: var(--color-dark-900); 
+            box-shadow: var(--shadow-elevation);
+        }
+
+        /* Timeline Scroll Bar Styling */
+        .timeline-scroll::-webkit-scrollbar {
+            height: 6px;
+        }
+        .timeline-scroll::-webkit-scrollbar-thumb {
+            background: var(--color-neutral-400);
+            border-radius: 3px;
+        }
+        .timeline-scroll::-webkit-scrollbar-track {
+            background: var(--color-dark-800);
+        }
+
+        /* Custom scrollbar for studies */
+        .custom-scroll::-webkit-scrollbar {
+            width: 8px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: var(--color-accent-blue);
+            border-radius: 4px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: var(--color-dark-900);
+        }
+        /* Mobile Sticky Footer */
+        @media (max-width: 767px) {
+            .mobile-sticky-footer {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 50;
+                background-color: var(--color-dark-900);
+                box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.5);
+                padding: 1rem;
+            }
+        }
+
+        /* Active Filter Chip Styling */
+        .chip-active {
+            background-color: var(--color-accent-blue) !important;
+            color: white !important;
+        }
+        
+        /* New Style for Vocal Range Card */
+        .vocal-card {
+            background: linear-gradient(145deg, var(--color-dark-800), #253147);
+            border: 1px solid var(--color-accent-blue);
+            box-shadow: 0 0 20px rgba(61, 90, 254, 0.4);
+        }
+        .vocal-item-title {
+            color: var(--color-accent-fuchsia);
+            font-weight: 700;
+        }
+        .vocal-item-detail {
+            color: var(--color-neutral-100);
+            font-weight: 600;
+        }
+        /* Custom card elements to meet specific display requirements */
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-neutral-100);
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+        .card-character {
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: var(--color-accent-fuchsia);
+            margin-bottom: 0.5rem;
+        }
+        .card-footer-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 0.75rem;
+            border-top: 1px solid var(--color-dark-900);
+        }
+        .badge-type {
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.25rem 0.5rem;
+            border-radius: 9999px;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+        }
+        /* Style for Collaboration Logos */
+        .collaboration-logo {
+            background-color: #5B21B6; /* Purple-800, vibrant but not CTA */
+            color: white;
+            border: 1px solid #7C3AED;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-32">
+        
+        <!-- HERO SECTION -->
+<section id="hero" class="relative overflow-hidden pt-24 pb-16 md:pt-32 md:pb-24 rounded-bl-[var(--radius-xl)] rounded-br-[var(--radius-xl)]">
+            
+            <!-- Background Image and Overlay -->
+<div class="absolute inset-0 bg-cover bg-center" 
+                 style="background-image: url('https://placehold.co/1200x800/0A0F1A/3D5AFE?text=Estudio+de+Doblaje+Moderno');">
+                <div class="absolute inset-0 bg-gradient-to-r from-[var(--color-accent-fuchsia)] to-[var(--color-accent-blue)] opacity-40"></div>
+            </div>
+
+            <div class="relative z-10 text-center max-w-4xl mx-auto p-8 bg-black bg-opacity-40 rounded-[var(--radius-xl)] backdrop-blur-sm">
+                <div class="mb-6">
+                    
+                    <!-- Profile Picture (Increased Size and Enhanced Border) -->
+<div class="inline-block w-40 h-40 bg-gray-600 rounded-full border-4 border-[var(--color-accent-fuchsia)] mx-auto mb-4 bg-cover bg-center shadow-2xl" 
+                         style="background-image: url('https://www.dropbox.com/scl/fi/hblorysorv8zjojepe4x9/1f144d24-f8cf-47a3-825f-54a21c66da28.png?rlkey=qk03i7hx1lclbmdr21mxlfoft&st=04cpaq45&dl=1');">
+                    </div>
+                    
+                    <!-- Name -->
+<h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-white" style="line-height: 1.1; text-shadow: 0 3px 8px rgba(0,0,0,0.6);">
+                        Victoria Céspedes <span class="font-extralight text-white/90">Legarreta</span>
+                    </h1>
+                </div>
+                
+                <p class="text-xl md:text-2xl font-normal mt-4 mb-6 text-white/80" style="font-family: 'Inter', sans-serif;">
+                    Actriz de Doblaje, Locutora y Voice Over (ES-LATAM).
+                </p>
+
+                
+                <!-- Key Tags -->
+<div class="flex flex-wrap justify-center gap-4 mb-10">
+                    <span class="px-4 py-2 bg-[var(--color-accent-blue)] rounded-full text-sm font-semibold shadow-lg">
+                        🎤 Rango Vocal: Niño/Adolescente
+                    </span>
+                    <span class="px-4 py-2 bg-[var(--color-accent-fuchsia)] rounded-full text-sm font-semibold shadow-lg">
+                        🌟 Más de 10 años de experiencia
+                    </span>
+                    
+                    <span class="px-4 py-2 bg-purple-600 rounded-full text-sm font-semibold shadow-lg">
+                        🎙️ Doblaje: Presencial/Remoto
+                    </span>
+                </div>
+
+                
+                <!-- CTA Buttons -->
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="#galeria" class="btn-primary px-8 py-4 rounded-xl text-lg font-bold shadow-lg transition-all">
+                        Ver Roles Destacados
+                    </a>
+                    <a href="#contacto" class="px-8 py-4 rounded-xl text-lg font-bold text-[var(--color-accent-fuchsia)] border-2 border-[var(--color-accent-fuchsia)] hover:bg-[var(--color-accent-fuchsia)] hover:text-white transition-colors">
+                        Contactar Ahora
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- ROLES GALLERY SECTION -->
+<section id="galeria" class="mt-20">
+            <h2 class="text-4xl font-bold mb-10 text-center">Galería de Roles Interpretados (Total: 77)</h2>
+
+            
+            <!-- Filter Bar (Sticky) -->
+<div id="sticky-filter-bar" class="sticky-filter py-4 mb-8 border-b border-[var(--color-dark-800)]">
+                <div class="flex flex-col lg:flex-row gap-4 items-center">
+                    
+                    <!-- Search Input -->
+<div class="relative flex-grow lg:w-1/2 w-full">
+                        <input type="text" id="search-input" placeholder="Buscar Personaje, Título o Estudio..." 
+                               oninput="handleSearchInput(this.value)"
+                               class="w-full px-5 py-3 pl-12 bg-[var(--color-dark-800)] rounded-xl text-[var(--color-neutral-100)] border border-[var(--color-dark-800)] focus:border-[var(--color-accent-blue)] focus:ring-1 focus:ring-[var(--color-accent-blue)] transition-colors">
+                        <svg class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-[var(--color-neutral-400)]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                    
+                    
+                    <!-- Filter Chips -->
+<div class="flex flex-wrap items-center gap-3 lg:w-1/2 justify-end">
+                        <span class="text-[var(--color-neutral-400)] text-sm font-medium hidden md:block">Filtrar por tipo:</span>
+                        
+                        
+<button id="filter-todos" onclick="handleTypeFilter('Todos')" 
+                                class="chip px-4 py-2 bg-[var(--color-dark-800)] rounded-full text-sm font-medium hover:bg-[var(--color-accent-fuchsia)] hover:text-white transition-colors chip-active">
+                            Todos
+                        </button>
+                        
+                        
+<button id="filter-animacion" onclick="handleTypeFilter('Animacion')" 
+                                class="chip px-4 py-2 bg-[var(--color-dark-800)] rounded-full text-sm font-medium hover:bg-[var(--color-accent-fuchsia)] hover:text-white transition-colors">
+                            Animación / Anime
+                        </button>
+                        
+                        
+<button id="filter-liveaction" onclick="handleTypeFilter('LiveAction')" 
+                                class="chip px-4 py-2 bg-[var(--color-dark-800)] rounded-full text-sm font-medium hover:bg-[var(--color-accent-fuchsia)] hover:text-white transition-colors">
+                            Live Action (Cine/Series)
+                        </button>
+
+                         
+<button id="filter-otros" onclick="handleTypeFilter('Otro')" 
+                                class="chip px-4 py-2 bg-[var(--color-dark-800)] rounded-full text-sm font-medium hover:bg-[var(--color-accent-fuchsia)] hover:text-white transition-colors">
+                            Otros / Misc
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            
+            <!-- Roles Grid -->
+<div id="roles-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 min-h-[500px]">
+                
+                <!-- Roles will be inserted here by JavaScript -->
+            </div>
+
+            
+            <!-- Result Count -->
+<div id="result-count" class="text-center mt-8 text-xl font-medium text-[var(--color-accent-fuchsia)]">
+                Mostrando todos los roles...
+            </div>
+        </section>
+
+        
+        <!-- TIMELINE SECTION -->
+<section id="timeline" class="mt-20">
+            <h2 class="text-4xl font-bold mb-10 text-center">Timeline de Carrera</h2>
+            
+            
+            <!-- Scrollable Timeline Track -->
+<div class="timeline-scroll overflow-x-scroll w-full pb-6">
+                <div class="flex items-center relative min-w-[250%] md:min-w-full">
+                    
+                    <!-- Horizontal Line -->
+<div class="absolute top-1/2 left-0 right-0 h-1 bg-[var(--color-neutral-400)] transform -translate-y-1/2"></div>
+                    
+                    
+                    <!-- Hitos (Milestones) -->
+<div class="relative flex-none w-1/5 md:w-1/6 text-center group">
+                        <div class="w-6 h-6 mx-auto bg-[var(--color-accent-fuchsia)] rounded-full border-4 border-white cursor-pointer group-hover:bg-[var(--color-accent-blue)] transition-colors" onclick="showTimelineDetail('2015')"></div>
+                        <p class="mt-4 text-lg font-bold">2015</p>
+                        <p class="text-sm text-[var(--color-neutral-400)]">Inicio Doblaje</p>
+                    </div>
+
+                    
+<div class="relative flex-none w-1/5 md:w-1/6 text-center group">
+                        <div class="w-6 h-6 mx-auto bg-[var(--color-accent-fuchsia)] rounded-full border-4 border-white cursor-pointer group-hover:bg-[var(--color-accent-blue)] transition-colors" onclick="showTimelineDetail('2019')"></div>
+                        <p class="mt-4 text-lg font-bold">2019</p>
+                        <p class="text-sm text-[var(--color-neutral-400)]">Roles Disney</p>
+                    </div>
+                    
+                    
+<div class="relative flex-none w-1/5 md:w-1/6 text-center group">
+                        <div class="w-6 h-6 mx-auto bg-[var(--color-accent-fuchsia)] rounded-full border-4 border-white cursor-pointer group-hover:bg-[var(--color-accent-blue)] transition-colors" onclick="showTimelineDetail('2022')"></div>
+                        <p class="mt-4 text-lg font-bold">2022</p>
+                        <p class="text-sm text-[var(--color-neutral-400)]">Sci-Fi & TV</p>
+                    </div>
+
+                    
+<div class="relative flex-none w-1/5 md:w-1/6 text-center group">
+                        <div class="w-6 h-6 mx-auto bg-[var(--color-accent-fuchsia)] rounded-full border-4 border-white cursor-pointer group-hover:bg-[var(--color-accent-blue)] transition-colors" onclick="showTimelineDetail('2024')"></div>
+                        <p class="mt-4 text-lg font-bold">2024</p>
+                        <p class="text-sm text-[var(--color-neutral-400)]">Protagónicos</p>
+                    </div>
+
+                     
+<div class="relative flex-none w-1/5 md:w-1/6 text-center group">
+                        <div class="w-6 h-6 mx-auto bg-[var(--color-accent-fuchsia)] rounded-full border-4 border-white cursor-pointer group-hover:bg-[var(--color-accent-blue)] transition-colors" onclick="showTimelineDetail('2025')"></div>
+                        <p class="mt-4 text-lg font-bold">2025</p>
+                        <p class="text-sm text-[var(--color-neutral-400)]">Proyectos Futuros</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <!-- Timeline Detail Panel -->
+<div id="timeline-detail" class="mt-8 p-6 bg-[var(--color-dark-800)] rounded-xl hidden">
+                <h3 class="text-2xl font-bold mb-4" id="timeline-year"></h3>
+                <p id="timeline-content">Haz clic en un hito para ver los detalles clave de ese año.</p>
+            </div>
+        </section>
+
+        
+        <!-- BIO & VOCAL DETAILS SECTION -->
+<section id="bio-details" class="mt-20 p-8 bg-[var(--color-dark-800)] rounded-3xl">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+                
+                <!-- BIO Column -->
+<div class="lg:col-span-1">
+                    <h2 class="text-4xl font-bold mb-6">Bio Breve</h2>
+                    
+                    
+<p class="text-lg text-white/90 leading-relaxed">
+                        Victoria Céspedes Legarreta es una actriz de doblaje juvenil mexicana. Tiene 14 años. Su voz es limpia, expresiva y versátil, interpretando edades vocales de **8 a 15 años**.
+                    </p>
+                    
+                    
+<p class="text-lg text-white/90 leading-relaxed mt-4">
+                        Se siente cómoda como protagonista curiosa y mejor amiga enérgica. También da vida a “magical girls”, estudiantes aplicadas y criaturas tiernas. Su versatilidad le permite abarcar desde tonos infantiles y traviesos hasta roles protagónicos complejos en cine y series, trabajando con los estudios más importantes de Latinoamérica.
+                    </p>
+                    
+                    
+<p class="text-lg text-white/90 leading-relaxed mt-4 border-t border-[var(--color-dark-900)] pt-4">
+                        En cabina mantiene dicción precisa y excelente timing para lipsync. Recibe dirección con rapidez, escucha al director y respeta tiempos de producción, entregando archivos limpios en el formato solicitado.
+                    </p>
+                    
+                    
+<p class="text-lg text-white/90 leading-relaxed mt-4 border-t border-[var(--color-dark-900)] pt-4">
+                        Trabaja en doblaje para animación y live action, realiza locución comercial familiar y educativa, y graba audiolibros infantiles y voces kid/teen para videojuegos. Está disponible para proyectos en español latino. La agenda es flexible y siempre con acompañamiento de un adulto. **Booking y contratos se gestionan con su tutor responsable.**
+                    </p>
+
+                </div>
+                
+                
+                <!-- VOCAL MAP Column -->
+<div class="lg:col-span-1 vocal-card p-6 rounded-3xl">
+                    <h2 class="text-3xl font-extrabold mb-5 text-[var(--color-accent-fuchsia)] flex items-center">
+                        <span class="mr-3 text-4xl">🎼</span> Mapa Vocal & Tessitura
+                    </h2>
+                    
+                    <ul class="space-y-4">
+                        <li class="border-b border-gray-700 pb-2">
+                            <p class="vocal-item-title flex justify-between">Extensión Confiable (90% Uso): <span class="vocal-item-detail text-[var(--color-accent-blue)]">G3–F5</span></p>
+                            <p class="text-xs text-[var(--color-neutral-400)]">Rango total que puede sostener con calidad y consistencia.</p>
+                        </li>
+                        <li class="border-b border-gray-700 pb-2">
+                            <p class="vocal-item-title flex justify-between">Tessitura (Zona Cómoda/Estable): <span class="vocal-item-detail text-[var(--color-accent-blue)]">D4–A♯4</span></p>
+                            <p class="text-xs text-[var(--color-neutral-400)]">Ideal para largas jornadas de diálogo y narración.</p>
+                        </li>
+                        <li class="border-b border-gray-700 pb-2">
+                            <p class="vocal-item-title flex justify-between">Zona Natural (Diálogos): <span class="vocal-item-detail text-[var(--color-accent-blue)]">E4–B4</span></p>
+                            <p class="text-xs text-[var(--color-neutral-400)]">Máxima inteligibilidad y fluidez natural.</p>
+                        </li>
+                        <li class="border-b border-gray-700 pb-2">
+                            <p class="vocal-item-title flex justify-between">Zona de Impacto (Remates Breves): <span class="vocal-item-detail text-[var(--color-accent-fuchsia)]">D5–F5</span></p>
+                            <p class="text-xs text-[var(--color-neutral-400)]">Para exclamaciones, gritos controlados y momentos de alta energía.</p>
+                        </li>
+                        <li class="pt-2">
+                            <p class="vocal-item-title mb-1">Passaggi Estimados (Transiciones):</p>
+                            <p class="text-sm text-white/90 ml-3">Primo: <span class="font-mono bg-gray-700 px-1 rounded">E4–F♯4</span> | Segundo: <span class="font-mono bg-gray-700 px-1 rounded">E5–F♯5</span></p>
+                        </li>
+                    </ul>
+                    <p class="text-sm italic mt-5 text-[var(--color-neutral-400)]">
+                        *Perspectiva: se proyecta la consolidación de G3–G5 estable, explorando picos por encima de F5 con técnica avanzada.
+                    </p>
+                </div>
+                
+                
+                <!-- STUDIOS & COLLABORATIONS Column -->
+<div class="lg:col-span-1">
+                    
+<h3 class="text-2xl font-bold mb-4 text-[var(--color-accent-fuchsia)]">Estudios y Empresas de Doblaje</h3>
+                    <div class="max-h-56 overflow-y-auto pr-4 custom-scroll">
+                        <ul class="space-y-2 text-base text-white/90 columns-2">
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Audiomaster Candiani</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Diseño en Audio</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Central Entertainment</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Cinematics Studio</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Grande Studios</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Iyuno México</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Jarpa Studio</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Macias Group</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Proddubb</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Media Access Company</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> MilVox</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> New Art</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Ruido Records</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> SDI Media de México</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> SIGE Produciendo</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> Taller Acústico S.C.</li>
+                            <li class="flex items-center"><span class="mr-2 text-[var(--color-accent-blue)]">•</span> VSI Mexico City</li>
+                        </ul>
+                    </div>
+                    
+                    <h3 class="text-xl font-bold mt-6 mb-3 text-[var(--color-accent-fuchsia)]">Colaboraciones Destacadas</h3>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Disney</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Netflix</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Universal</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Marvel</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Pixar</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">HBO</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Lucasfilm</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">MTV</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Crunchyroll</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Cartoon Network</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Nintendo</span></div>
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">BBC</span></div> 
+                        <div class="h-12 collaboration-logo rounded-lg flex items-center justify-center p-2"><span class="text-xs">Prime Video</span></div>
+                    </div>
+                    <p class="text-xs mt-6 text-[var(--color-neutral-400)] italic">
+                        Nota Legal: Los logos y nombres de marca son propiedad de sus respectivos dueños.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- CONTACT SECTION -->
+<section id="contacto" class="mt-20 text-center">
+            <h2 class="text-4xl font-bold mb-6">¿Interesado en una Colaboración?</h2>
+            <p class="text-xl text-[var(--color-neutral-400)] mb-10">Contáctame directamente para cotizaciones, demos personalizados o sesiones de casting.</p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-6 max-w-lg mx-auto">
+                <a href="https://wa.me/525560837398" target="_blank" class="flex items-center justify-center btn-primary px-8 py-4 rounded-xl text-lg font-bold shadow-lg transition-all">
+                    <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.001 2.001c-5.525 0-10 4.475-10 10s4.475 10 10 10 10-4.475 10-10-4.475-10-10-10zm0 18c-4.411 0-8-3.589-8-8s3.589-8 8-8 8 3.589 8 8-3.589 8-8 8zm4.5-9.5c.34 0 .6.26.6.6v2.6c0 .34-.26.6-.6.6h-2.6c-.34 0-.6-.26-.6-.6v-2.6c0-.34.26-.6.6-.6h2.6zm-1.3 5.2c-.34 0-.6-.26-.6-.6v-1.6c0-.34.26-.6.6-.6h1.6c.34 0 .6.26.6.6v1.6c0 .34-.26.6-.6.6h-1.6zm-4.7 0c-.34 0-.6-.26-.6-.6v-1.6c0-.34.26-.6.6-.6h1.6c.34 0 .6.26.6.6v1.6c0 .34-.26.6-.6.6h-1.6zm-2.8-5.2c.34 0 .6.26.6.6v2.6c0 .34-.26.6-.6.6h-2.6c-.34 0-.6-.26-.6-.6v-2.6c0-.34.26-.6.6-.6h2.6z"/></svg>
+                    WhatsApp (55 6083 7398)
+                </a>
+                <a href="mailto:andrea.legarreta@gmail.com" class="flex items-center justify-center px-8 py-4 rounded-xl text-lg font-bold text-[var(--color-accent-blue)] border-2 border-[var(--color-accent-blue)] hover:bg-[var(--color-accent-blue)] hover:text-white transition-colors">
+                    <svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-1 8h-18a2 2 0 01-2-2V6a2 2 0 012-2h18a2 2 0 012 2v8a2 2 0 01-2 2z"></path></svg>
+                    Enviar Correo
+                </a>
+            </div>
+        </section>
+
+    
+    <!-- Mobile Sticky Footer -->
+<div class="mobile-sticky-footer md:hidden flex justify-around items-center">
+        <a href="https://wa.me/525560837398" target="_blank" class="flex-1 text-center py-3 rounded-xl bg-[var(--color-accent-fuchsia)] text-white font-bold mx-1 hover:opacity-90 transition-opacity">
+            <span class="text-lg">💬</span> WhatsApp
+        </a>
+        <a href="mailto:andrea.legarreta@gmail.com" class="flex-1 text-center py-3 rounded-xl bg-[var(--color-accent-blue)] text-white font-bold mx-1 hover:opacity-90 transition-opacity">
+            <span class="text-lg">✉️</span> Email
+        </a>
+        <a href="tel:+525560837398" class="flex-1 text-center py-3 rounded-xl bg-[var(--color-dark-800)] text-[var(--color-neutral-100)] font-bold mx-1 hover:bg-[var(--color-dark-900)] transition-colors">
+            <span class="text-lg">📞</span> Tel
+        </a>
+    </div>
+
+    
+    <!-- Footer -->
+<footer class="bg-[var(--color-dark-800)] text-[var(--color-neutral-400)] py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>Representante: Andrea Legarreta | Tel: +52 1 55 6083 7398 | Email: andrea.legarreta@gmail.com</p>
+            <p class="mt-2">© 2024 Victoria Céspedes Legarreta. Todos los derechos reservados.</p>
+            <p class="mt-1 text-xs italic">
+                Aviso: Los créditos de películas y el uso de logotipos de marcas son estrictamente referenciales y pertenecen a sus respectivos propietarios.
+            </p>
+            <a href="#" onclick="alert('Simulación: Abre Aviso de Privacidad')" class="text-[var(--color-accent-blue)] hover:underline mt-1 inline-block text-xs">Aviso de Privacidad Básico</a>
+        </div>
+    </footer>
+
+    
+    <!-- JavaScript for Roles Data and Logic -->
+<script>
+        // Roles Data - LISTA COMPLETA Y DETALLADA DE CRÉDITOS (77 entradas)
+        const allRolesData = [
+            // --- LIVE ACTION: SERIES Y ESPECIALES ---
+            { character: "Princesa Leia Organa (Vivien Lyra Blair)", title: "Obi-Wan Kenobi", year: "2022", type: "Miniserie Live Action", studio: "Disney+/Lucasfilm" },
+            { character: "Ella misma (Kingston Foster)", title: "Obi-Wan Kenobi: El regreso del Jedi", year: "2022", type: "Documental/Especial", studio: "Disney+" },
+            // --- LIVE ACTION: ZOMBIES FRANCHISE ---
+            { character: "Zoey (Kingston Foster)", title: "Zombies 4: El origen de los vampiros", year: "2025", type: "Película Live Action", studio: "Disney Channel" },
+            { character: "Zoey (Kingston Foster)", title: "Zombies 3", year: "2022", type: "Película Live Action", studio: "Disney Channel" },
+            { character: "Zoey (Kingston Foster)", title: "Zombies 2", year: "2020", type: "Película Live Action", studio: "Disney Channel" },
+            { character: "Zoey (Kingston Foster)", title: "Zombies", year: "2018", type: "Película Live Action", studio: "Disney Channel" },
+            // --- LIVE ACTION: PELÍCULAS (PROTAGÓNICOS/MAYORES) ---
+            { character: "Tally Youngblood (joven) (Sarah Vattano)", title: "Los feos", year: "2024", type: "Película Live Action", studio: "Netflix" },
+            { character: "Princesa Issa (Stella Grace Fitzgerald)", title: "Rebel Moon (Parte dos): La guerrera que deja marcas", year: "2024", type: "Película Live Action", studio: "Netflix" },
+            { character: "Maxine 'Minx' Miller (niña) (Charley Rowan McCain)", title: "MaXXXine", year: "2024", type: "Película Live Action", studio: "A24 / Cine" },
+            { character: "Abigail (Alisha Weir)", title: "Abigail", year: "2024", type: "Película Live Action", studio: "Universal / Cine" },
+            { character: "Sophia Álvarez (London Garza)", title: "Un viaje al corazón", year: "2024", type: "Película Live Action", studio: "Cine Independiente" },
+            { character: "Bryony Furleigh (Alexa Goddall)", title: "Ritos ocultos", year: "2023", type: "Película Live Action", studio: "Cine de Terror" },
+            { character: "Sawyer Harper (Vivien Lyra Blair)", title: "Boogeyman: Tu miedo es real", year: "2023", type: "Película Live Action", studio: "Cine" },
+            { character: "Curly (Florence Bensberg)", title: "Peter Pan y Wendy", year: "2023", type: "Película Live Action", studio: "Disney+" },
+            { character: "Sarah Sanderson (niña) (Juju Journey Brener)", title: "Abracadabra 2", year: "2022", type: "Película Live Action", studio: "Disney+" },
+            { character: "Yelena Belova (niña) (Violet McGraw)", title: "Black Widow", year: "2021", type: "Película Live Action", studio: "Marvel / Disney" },
+            { character: "Hua Xiu (niña) (Elena Askin)", title: "Mulán", year: "2020", type: "Película Live Action", studio: "Disney" },
+            { character: "Amelia (Elizabeth Caro)", title: "Dog Days", year: "2018", type: "Película Live Action", studio: "Cine" },
+            { character: "Chloe", title: "Freaks", year: "2018", type: "Película Live Action", studio: "Cine" },
+            { character: "Nadia", title: "TV Movie (Patrick)", year: "2018", type: "TV Movie Live Action", studio: "Estudios Varios" },
+            // --- LIVE ACTION: PELÍCULAS (VOCES ADICIONALES) ---
+            { character: "Voces adicionales", title: "¡Viva la vida!", year: "2025", type: "Película Live Action", studio: "Estudios Varios" },
+            { character: "Voces adicionales", title: "Sonríe 2", year: "2024", type: "Película Live Action", studio: "Cine" },
+            { character: "Voces adicionales", title: "Fabricante de lágrimas", year: "2024", type: "Película Live Action", studio: "Netflix" },
+            { character: "Voces adicionales", title: "La escuela del bien y del mal", year: "2022", type: "Película Live Action", studio: "Netflix" },
+            { character: "Voces adicionales", title: "Pinocho", year: "2022", type: "Película Live Action", studio: "Estudios Varios" },
+            { character: "Voces adicionales", title: "No respires 2", year: "2021", type: "Película Live Action", studio: "Cine" },
+            { character: "Voces adicionales", title: "Free Guy: Tomando el control", year: "2021", type: "Película Live Action", studio: "Disney" },
+            { character: "Voces adicionales", title: "Jingle Jangle: Una mágica Navidad", year: "2020", type: "Película Live Action", studio: "Netflix" },
+            { character: "Voces adicionales", title: "The Sisters Brothers", year: "2018", type: "Película Live Action", studio: "Cine" },
+            // --- LIVE ACTION: SERIES Y MINISERIES (ESPECÍFICOS) ---
+            { character: "Rika", title: "One Piece", year: "2023", type: "Serie Live Action", studio: "Netflix" },
+            { character: "Alice Creel", title: "Stranger Things", year: "2022", type: "Serie Live Action", studio: "Netflix" },
+            { character: "Varios personajes", title: "Teen Mom: Reunión familiar", year: "2023", type: "Reality Show", studio: "MTV" },
+            { character: "Morgan", title: "Sydney como Max", year: "2019", type: "Serie Live Action", studio: "Disney" },
+            { character: "Lindy", title: "Estación 19", year: "2018", type: "Serie Live Action", studio: "ABC / Disney" },
+            { character: "Flor Medina", title: "Anatomía según Grey", year: "2018", type: "Serie Live Action", studio: "ABC / Disney" },
+            { character: "Lejia (joven)", title: "La cúpula de cristal", year: "2025", type: "Miniserie Live Action", studio: "Estudios Varios" },
+            { character: "Osha Aniseya / Mae Aniseya (joven) (Lauren Brady)", title: "The Acolyte", year: "2024", type: "Miniserie Live Action", studio: "Disney+ / Lucasfilm" },
+            { character: "Charlie (Yuna Bennet)", title: "La señal", year: "2024", type: "Miniserie Live Action", studio: "Netflix" },
+            { character: "Liv Rivera (joven) (Joselyn Picard)", title: "Sigue respirando", year: "2022", type: "Miniserie Live Action", studio: "Netflix" },
+            { character: "Niña en museo (Anouk Christiansen)", title: "Moon Knight", year: "2022", type: "Miniserie Live Action", studio: "Marvel / Disney" },
+            { character: "Hija de Ana (Gabriella Lahoz Thomas)", title: "Hawkeye", year: "2021", type: "Miniserie Live Action", studio: "Marvel / Disney" },
+            { character: "Pang", title: "El mañana y yo", year: "2024", type: "Drama Tailandés", studio: "Estudios Varios" },
+            // --- LIVE ACTION: SERIES Y MINISERIES (VOCES ADICIONALES) ---
+            { character: "Voces adicionales", title: "Los detectives difuntos", year: "2024", type: "Serie Live Action", studio: "Netflix" },
+            { character: "Voces adicionales", title: "Asalto en helicóptero", year: "2024", type: "Miniserie Live Action", studio: "Estudios Varios" },
+            { character: "Voces adicionales", title: "Antracita", year: "2024", type: "Miniserie Live Action", studio: "Netflix" },
+            // --- ANIMACIÓN: SERIES (ESPECÍFICOS) ---
+            { character: "Lara Croft (niña)", title: "Tomb Raider: La leyenda de Lara Croft", year: "2024-presente", type: "Serie Animada", studio: "Netflix" },
+            { character: "Muffin", title: "Pequeñas historias de Bluey", year: "2024-presente", type: "Serie Animada", studio: "Disney / BBC" },
+            { character: "Muffin", title: "Bluey", year: "2020-presente", type: "Serie Animada", studio: "Disney / BBC" },
+            { character: "Miina", title: "Naruto", year: "2024", type: "Anime", studio: "Crunchyroll" },
+            { character: "Dot", title: "Marvel's Hit-Monkey", year: "2024", type: "Serie Animada", studio: "Marvel / Hulu" },
+            { character: "Dizzy (voz provisional) / Dee Dee (voz principal)", title: "Calle Dálmatas 101", year: "2019-2020", type: "Serie Animada", studio: "Disney" },
+            { character: "Katie, Fancy, Missy, Foxie", title: "Bebés Llorones lágrimas mágicas", year: "2019", type: "Serie Animada", studio: "Estudios Varios" },
+            { character: "Casandra (niña)", title: "Enredados otra vez: La serie", year: "2019", type: "Serie Animada", studio: "Disney" },
+            { character: "Peatrice", title: "Nutty Tales", year: "2019", type: "Serie Animada", studio: "Estudios Varios" },
+            { character: "Melissa Chase (niña)", title: "La ley de Milo Murphy", year: "2019", type: "Serie Animada", studio: "Disney" },
+            { character: "Brooke", title: "Grandes héroes: La serie", year: "2018-2021", type: "Serie Animada", studio: "Disney" },
+            // --- ANIMACIÓN: SERIES (VOCES ADICIONALES) ---
+            { character: "Voces adicionales", title: "Ganes o Pierdas", year: "2025", type: "Serie Animada", studio: "Estudios Varios" },
+            { character: "Voces adicionales", title: "Coop y Cami", year: "2018", type: "Serie Animada", studio: "Disney" },
+            { character: "Abigail, Voces adicionales", title: "Muppet Babies", year: "2019", type: "Serie Animada", studio: "Disney" },
+            { character: "Voces adicionales", title: "¡Vamos Luna!", year: "2019", type: "Serie Animada", studio: "Estudios Varios" },
+            // --- ANIMACIÓN: PELÍCULAS (ESPECÍFICOS) ---
+            { character: "Ursa (joven) (Cherami Leigh)", title: "Depredador: Cazador de Asesinos", year: "2025", type: "Película Animada", studio: "Hulu / 20th Century" },
+            { character: "Frida Kahlo (niña)", title: "Hola, Frida", year: "2024", type: "Película Animada", studio: "Estudios Varios" },
+            { character: "Ember Lumen (niña) (Reagan To)", title: "Elementos", year: "2023", type: "Película Animada", studio: "Pixar / Disney" },
+            { character: "Destello Mercader (Juliet Jelenic)", title: "Super Mario Bros.: La película", year: "2023", type: "Película Animada", studio: "Universal / Nintendo" },
+            { character: "Kat Elliot (niña) (Serelle Strickland)", title: "Wendell y Wild", year: "2022", type: "Película Animada", studio: "Netflix" },
+            { character: "Izzy Hawthorne (niña) (Keira Hairston)", title: "Lightyear", year: "2022", type: "Película Animada", studio: "Pixar / Disney" },
+            { character: "Anna (niña) (Mattea Conforti)", title: "Frozen II", year: "2019", type: "Película Animada", studio: "Disney" },
+            // --- ANIMACIÓN: PELÍCULAS (VOCES ADICIONALES) ---
+            { character: "Voces adicionales", title: "Raya y el último dragón", year: "2021", type: "Película Animada", studio: "Disney" },
+            { character: "Voces adicionales", title: "El dragón de la tetera", year: "2021", type: "Película Animada", studio: "Estudios Varios" },
+            { character: "Voces adicionales", title: "Ron da error", year: "2021", type: "Película Animada", studio: "Disney" },
+            { character: "Voces adicionales", title: "Scrooge: Cuento de Navidad", year: "2022", type: "Película Animada", studio: "Disney" },
+            { character: "Voces adicionales", title: "Krakens y sirenas: Conoce a los Gillman", year: "2023", type: "Película Animada", studio: "Universal" },
+            { character: "Voces adicionales", title: "El Rey Mono", year: "2023", type: "Película Animada", studio: "Netflix" },
+            // --- ANIME: SERIES Y PELÍCULAS (ESPECÍFICOS Y AA) ---
+            { character: "Mei", title: "Tougen Anki", year: "2025", type: "Anime", studio: "Estudios Varios" },
+            { character: "Mina", title: "Naruto Shippuden", year: "2025", type: "Anime", studio: "Crunchyroll" },
+            { character: "Kirimi Nekozawa", title: "Ouran High School Host Club", year: "2024-2025", type: "Anime", studio: "Estudios Varios" },
+            { character: "Marie Schneider", title: "Capitán Tsubasa: Junior Youth Arc", year: "2023-2024", type: "Anime", studio: "Estudios Varios" },
+            { character: "Voces adicionales", title: "SHY", year: "2023", type: "Anime", studio: "Crunchyroll" },
+            { character: "Voces adicionales", title: "My Hero Academia: Ahora es tu turno", year: "2024", type: "Película de Anime", studio: "Sony / Cine" },
+            // --- OTRAS PRODUCCIONES (Documentales, Dramas, Videojuegos, Eventos) ---
+            { character: "Tabatha", title: "Queer Eye", year: "2023", type: "Reality Show", studio: "Netflix" },
+            { character: "Voces adicionales", title: "Pixar en la vida real", year: "2019", type: "Corto/Live Action", studio: "Disney+" },
+            { character: "Voces adicionales", title: "La Barbie negra", year: "2023", type: "Documental", studio: "Estudios Varios" },
+            { character: "Voces adicionales", title: "El que no gana no ama", year: "2024", type: "Drama Coreano", studio: "Estudios Varios" },
+            { character: "Voces adicionales", title: "¡Doona!", year: "2023", type: "Drama Coreano", studio: "Netflix" },
+            { character: "Voces adicionales", title: "El beso del destino", year: "2022", type: "Drama Coreano", studio: "Estudios Varios" },
+            { character: "Voces adicionales", title: "Somebody", year: "2022", type: "Drama Coreano", studio: "Netflix" },
+            { character: "Angela y Ellie (Voces Jugables)", title: "Mobile Legends: Bang Bang", year: "2024", type: "Videojuego", studio: "Estudios Varios" },
+            { character: "Muffin (Voz Jugable)", title: "Bluey: El videojuego", year: "2023", type: "Videojuego", studio: "Disney / BBC" },
+            // --- EVENTOS ESPECIALES Y PUBLICIDAD ---
+            { character: "Kingstone Foster", title: "Zombies Halloween Cast Party", year: "2018", type: "Especial de TV", studio: "Disney Channel" },
+            { character: "Callie", title: "Disney's Fairy Tale Weddings", year: "2019", type: "Especial de TV", studio: "Disney Channel" },
+            { character: "Voces adicionales", title: "Espectacular 90 Aniversario de Mickey", year: "2018", type: "Especial de TV", studio: "Disney Channel" },
+            { character: "Voces adicionales", title: "Mickey and the Roadster", year: "2018", type: "Especial de TV", studio: "Disney Channel" },
+            { character: "Canción (Vocalista)", title: "La Sirenita 30 años", year: "2019", type: "Especial Musical", studio: "Disney" },
+            { character: "Varios (Voz comercial)", title: "Promos Disney 'Soy Princesa Siendo Yo'", year: "2017-presente", type: "Publicidad", studio: "Disney" }
+        ];
+
+        let currentFilter = 'Todos';
+        let currentSearch = '';
+
+        /**
+         * Convierte los datos del rol en una cadena HTML para su visualización.
+         * Se asegura que la estructura pedida (Título, Personaje/Rol, Año, Tipo, Estudio) se respete.
+         * @param {Object} role - El objeto de rol de allRolesData.
+         * @returns {string} La cadena HTML de la tarjeta de rol.
+         */
+        function createRoleCard(role) {
+            let typeColor;
+            
+            // Asignación de color según el tipo para que sea visible
+            if (role.type.includes('Animada') || role.type.includes('Anime') || role.type.includes('Serie Animada')) {
+                typeColor = 'bg-indigo-600'; // Azul oscuro para Animación
+            } else if (role.type.includes('Live Action') || role.type.includes('Miniserie') || role.type.includes('TV Movie') || role.type.includes('Serie Live Action')) {
+                typeColor = 'bg-red-600'; // Rojo para Live Action
+            } else if (role.type.includes('Videojuego') || role.type.includes('Publicidad')) {
+                 typeColor = 'bg-green-600'; // Verde para Videojuegos/Publicidad
+            } else {
+                typeColor = 'bg-gray-600'; // Gris para Otros (Dramas, Documentales, Especiales)
+            }
+            
+            // Reemplaza el texto "Voces adicionales" por "Voz Adicional" para más concisión
+            const characterText = role.character.includes("Voces adicionales") ? "Voz Adicional (Varios)" : `como ${role.character}`;
+
+            return `
+                <div class="role-card p-4 bg-[var(--color-dark-800)] rounded-xl shadow-lg border-b-4 border-l-4 border-transparent hover:border-[var(--color-accent-blue)] transition-all duration-300 cursor-pointer" onclick="showRoleDetail(this, '${role.character}', '${role.title}', '${role.year}', '${role.studio}')">
+                    <div class="card-title">${role.title}</div>
+                    <div class="card-character">${characterText}</div>
+                    <p class="text-sm text-[var(--color-neutral-400)]">${role.studio}</p>
+                    <div class="card-footer-info mt-4">
+                        <span class="text-xs font-semibold text-[var(--color-neutral-400)]">${role.year}</span>
+                        <span class="badge-type ${typeColor} text-white">${role.type}</span>
+                    </div>
+                </div>
+            `;
+        }
+
+        /**
+         * Filtra y renderiza la cuadrícula de roles.
+         */
+        function renderRoles() {
+            const grid = document.getElementById('roles-grid');
+            const countDisplay = document.getElementById('result-count');
+            const totalRoles = allRolesData.length;
+
+            const filteredRoles = allRolesData.filter(role => {
+                // Type Filter Logic (Updated to handle new granular types)
+                let matchesType = false;
+                if (currentFilter === 'Todos') {
+                    matchesType = true;
+                } else if (currentFilter === 'Animacion') {
+                    matchesType = role.type.includes('Animada') || role.type.includes('Anime') || role.type.includes('Serie Animada');
+                } else if (currentFilter === 'LiveAction') {
+                    matchesType = role.type.includes('Live Action') || role.type.includes('Miniserie') || role.type.includes('TV Movie') || role.type.includes('Serie Live Action');
+                } else if (currentFilter === 'Otro') {
+                    matchesType = role.type.includes('Videojuego') || role.type.includes('Publicidad') || role.type.includes('Documental') || role.type.includes('Drama') || role.type.includes('Especial') || role.type.includes('Reality Show');
+                }
+
+                // Search Filter
+                const searchLower = currentSearch.toLowerCase();
+                const matchesSearch = !searchLower ||
+                                      role.character.toLowerCase().includes(searchLower) ||
+                                      role.title.toLowerCase().includes(searchLower) ||
+                                      role.studio.toLowerCase().includes(searchLower);
+
+                return matchesType && matchesSearch;
+            });
+
+            // Sort by year descending (most recent first)
+            filteredRoles.sort((a, b) => parseInt(b.year.substring(0, 4)) - parseInt(a.year.substring(0, 4)));
+
+
+            if (filteredRoles.length > 0) {
+                grid.innerHTML = filteredRoles.map(createRoleCard).join('');
+                countDisplay.textContent = `Mostrando ${filteredRoles.length} de ${totalRoles} roles.`;
+            } else {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-10">
+                        <svg class="w-16 h-16 mx-auto text-[var(--color-neutral-400)] mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <p class="text-xl font-semibold text-white/80">No se encontraron roles.</p>
+                        <p class="text-[var(--color-neutral-400)]">Intenta con otro filtro o término de búsqueda.</p>
+                    </div>
+                `;
+                countDisplay.textContent = `No se encontraron roles.`;
+            }
+        }
+
+        /**
+         * Maneja el clic en un chip de filtro.
+         * @param {string} type - El tipo de filtro.
+         */
+        function handleTypeFilter(type) {
+            currentFilter = type;
+            
+            // Actualizar estado activo para los chips
+            document.querySelectorAll('.chip').forEach(chip => {
+                chip.classList.remove('chip-active');
+            });
+            document.getElementById(`filter-${type.toLowerCase().replace(/\s/g, '')}`).classList.add('chip-active');
+
+            renderRoles();
+        }
+
+        /**
+         * Maneja el evento de entrada de búsqueda.
+         * @param {string} value - El valor actual de entrada de búsqueda.
+         */
+        function handleSearchInput(value) {
+            currentSearch = value;
+            renderRoles();
+        }
+
+        /**
+         * Muestra un detalle simulado del rol (se mantiene simple para el entorno de un solo archivo).
+         */
+        function showRoleDetail(element, character, title, year, studio) {
+            // Eliminar estado activo previo
+            document.querySelectorAll('.role-card').forEach(card => card.style.borderBottomColor = 'transparent');
+            
+            // Resaltar la tarjeta clickeada
+            element.style.borderBottomColor = 'var(--color-accent-fuchsia)';
+
+            // Se mantiene el log en consola para simular la vista detallada
+            console.log(`Detalle del Rol - Título: ${title} | Personaje: ${character} | Año: ${year} | Estudio: ${studio}`);
+        }
+
+        /**
+         * Muestra detalles de un hito en la línea de tiempo.
+         * @param {string} year - El año del hito.
+         */
+        function showTimelineDetail(year) {
+            const detailPanel = document.getElementById('timeline-detail');
+            const yearText = document.getElementById('timeline-year');
+            const contentText = document.getElementById('timeline-content');
+
+            const details = {
+                '2015': { title: 'Inicio Formal en Doblaje', content: 'Tras formación intensiva en locución y doblaje, Victoria inicia sus primeros trabajos en voces de ambiente y personajes secundarios infantiles en estudios pequeños, consolidando su técnica en cabina.' },
+                '2019': { title: 'Consolidación en Proyectos Disney (Zombies, Enredados, Bluey)', content: 'Marca un punto de inflexión con la obtención de roles recurrentes y secundarios importantes en series y películas de Disney Channel, incluyendo su primera participación en la franquicia ZOMBIES. Inicia como voz de Muffin en Bluey.' },
+                '2022': { title: 'Expansión a Sci-Fi, Marvel y HBO Max', content: 'Comienza a ser llamada para producciones de alto perfil en géneros más complejos, como Star Wars (Princesa Leia niña), Marvel (Moon Knight, Hawkeye) y series de HBO, demostrando versatilidad en el drama y la ciencia ficción.' },
+                '2024': { title: 'Roles Protagónicos de Alto Impacto y Anime', content: 'Obtiene protagónicos en importantes largometrajes cinematográficos (ABIGAIL, MAXXXINE) y series limitadas (THE ACOLYTE), estableciéndose firmemente en el rango vocal juvenil de prestigio. Expande su trabajo en Anime.' },
+                '2025': { title: 'Proyectos Futuros y Franquicias en Curso', content: 'Lanza grandes proyectos como ZOMBIES 4, Depredador: Cazador de Asesinos y Naruto Shippuden. Continúa con la expansión del rango vocal y roles jugables en Videojuegos.' }
+            };
+
+            const detail = details[year];
+            if (detail) {
+                yearText.textContent = `Hito: ${detail.title} (${year})`;
+                contentText.textContent = detail.content;
+                detailPanel.classList.remove('hidden');
+                
+                // Scroll to the detail panel
+                detailPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Inicializar la visualización de roles cuando la página carga
+        document.addEventListener('DOMContentLoaded', () => {
+            renderRoles();
+            showTimelineDetail('2024'); 
+        });
+    </script>
+</body>
+</html>
