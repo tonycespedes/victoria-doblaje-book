@@ -9,6 +9,7 @@
     <meta property="og:description" content="Portfolio interactivo de Victoria Céspedes - Actriz de doblaje con experiencia en Disney, Netflix, Marvel y más.">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#0A0F1A">
+    <link rel="icon" href="https://em-content.zobj.net/source/twitter/376/studio-microphone_1f399-fe0f.png">
     
     <title>Victoria Céspedes Legarreta | Actriz de Doblaje - Portfolio Profesional</title>
     
@@ -654,6 +655,16 @@
             0% { background-position: 200% 0; }
             100% { background-position: -200% 0; }
         }
+
+        /* ============ AUDIO DEMOS ============ */
+        .audio-card {
+            transition: all 300ms ease-in-out;
+        }
+
+        .audio-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
     </style>
 </head>
 <body class="min-h-screen">
@@ -755,6 +766,40 @@
             </div>
         </section>
 
+        <!-- ============ AUDIO DEMOS SECTION ============ -->
+        <section id="audio-demos" class="mt-24">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center">Demos de Voz</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Demo 1: Comercial -->
+                <div class="audio-card bg-dark-800 rounded-2xl p-6 border border-accent-fuchsia/30">
+                    <h3 class="text-xl font-bold mb-3 text-accent-fuchsia">Demo Comercial</h3>
+                    <p class="text-sm text-neutral-400 mb-4">Voz juvenil, enérgica y amigable.</p>
+                    <audio controls class="w-full">
+                        <source src="https://www.dropbox.com/scl/fi/example/demo_comercial.mp3?rlkey=example&dl=1" type="audio/mpeg">
+                        Tu navegador no soporta el elemento de audio.
+                    </audio>
+                </div>
+                <!-- Demo 2: Narración -->
+                <div class="audio-card bg-dark-800 rounded-2xl p-6 border border-accent-blue/30">
+                    <h3 class="text-xl font-bold mb-3 text-accent-blue">Demo Narración</h3>
+                    <p class="text-sm text-neutral-400 mb-4">Voz cálida, ideal para audiolibros y documentales.</p>
+                    <audio controls class="w-full">
+                        <source src="https://www.dropbox.com/scl/fi/example/demo_narracion.mp3?rlkey=example&dl=1" type="audio/mpeg">
+                        Tu navegador no soporta el elemento de audio.
+                    </audio>
+                </div>
+                <!-- Demo 3: Personajes -->
+                <div class="audio-card bg-dark-800 rounded-2xl p-6 border border-accent-cyan/30">
+                    <h3 class="text-xl font-bold mb-3 text-accent-cyan">Demo Personajes</h3>
+                    <p class="text-sm text-neutral-400 mb-4">Muestra de versatilidad para animación y videojuegos.</p>
+                    <audio controls class="w-full">
+                        <source src="https://www.dropbox.com/scl/fi/example/demo_personajes.mp3?rlkey=example&dl=1" type="audio/mpeg">
+                        Tu navegador no soporta el elemento de audio.
+                    </audio>
+                </div>
+            </div>
+        </section>
+
         
         <!-- ============ ROLES GALLERY SECTION ============ -->
         <section id="galeria" class="mt-20">
@@ -813,13 +858,21 @@
             
             <!-- Roles Grid -->
             <div id="roles-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 min-h-[500px]">
-                <!-- Roles will be inserted here by JavaScript -->
+                <!-- Skeletons -->
+                <div class="role-card skeleton h-48"></div>
+                <div class="role-card skeleton h-48"></div>
+                <div class="role-card skeleton h-48"></div>
+                <div class="role-card skeleton h-48"></div>
+                <div class="role-card skeleton h-48"></div>
+                <div class="role-card skeleton h-48"></div>
+                <div class="role-card skeleton h-48"></div>
+                <div class="role-card skeleton h-48"></div>
             </div>
 
             
             <!-- Result Count -->
             <div id="result-count" class="text-center mt-12 text-lg font-medium text-accent-fuchsia">
-                Mostrando todos los roles...
+                Cargando roles...
             </div>
         </section>
 
@@ -878,26 +931,26 @@
         
         <!-- ============ BIO & VOCAL DETAILS SECTION ============ -->
         <section id="bio-section" class="mt-24 p-8 md:p-12 bg-dark-800 rounded-3xl border border-accent-blue/20">
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
                 
                 <!-- BIO Column -->
                 <div class="lg:col-span-1">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-8 text-white">Bio Breve</h2>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">Bio Breve</h2>
                     
-                    <p class="text-base md:text-lg text-white/90 leading-relaxed mb-6">
-                        Victoria Céspedes Legarreta es una <span class="text-accent-fuchsia font-semibold">actriz de doblaje juvenil mexicana</span> con 14 años de edad. Su voz es limpia, expresiva y versátil, interpretando edades vocales de <span class="font-semibold">8 a 15 años</span>.
-                    </p>
-                    
-                    <p class="text-base md:text-lg text-white/90 leading-relaxed mb-6">
-                        Se siente cómoda como <span class="text-accent-blue font-semibold">protagonista curiosa y mejor amiga enérgica</span>. También da vida a "magical girls", estudiantes aplicadas y criaturas tiernas. Su versatilidad le permite abarcar desde tonos infantiles y traviesos hasta roles protagónicos complejos en cine y series.
-                    </p>
-                    
-                    <div class="border-t border-dark-700 pt-6 mt-6">
-                        <p class="text-base md:text-lg text-white/90 leading-relaxed mb-6">
+                    <div class="space-y-6 text-base md:text-lg text-white/90 leading-relaxed">
+                        <p>
+                            Victoria Céspedes Legarreta es una <span class="text-accent-fuchsia font-semibold">actriz de doblaje juvenil mexicana</span> con 14 años de edad. Su voz es limpia, expresiva y versátil, interpretando edades vocales de <span class="font-semibold">8 a 15 años</span>.
+                        </p>
+
+                        <p>
+                            Se siente cómoda como <span class="text-accent-blue font-semibold">protagonista curiosa y mejor amiga enérgica</span>. También da vida a "magical girls", estudiantes aplicadas y criaturas tiernas. Su versatilidad le permite abarcar desde tonos infantiles y traviesos hasta roles protagónicos complejos en cine y series.
+                        </p>
+
+                        <p class="border-t border-dark-700 pt-6">
                             En cabina mantiene <span class="font-semibold">dicción precisa y excelente timing para lipsync</span>. Recibe dirección con rapidez, escucha al director y respeta tiempos de producción.
                         </p>
                         
-                        <p class="text-base md:text-lg text-white/90 leading-relaxed">
+                        <p>
                             Trabaja en doblaje para animación y live action, realiza locución comercial familiar y educativa, y graba audiolibros infantiles. Disponible para proyectos en español latino. <span class="text-accent-fuchsia font-semibold">Booking y contratos se gestionan con su tutor responsable.</span>
                         </p>
                     </div>
@@ -1089,348 +1142,14 @@
         </footer>
     </div>
 
+    <!-- ============ SCROLL TO TOP BUTTON ============ -->
+    <button id="scroll-to-top" class="fixed bottom-8 right-8 bg-accent-fuchsia p-3 rounded-full text-white shadow-lg hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
     <!-- ============ JAVASCRIPT ============ -->
-    <script>
-        // Roles Data - LISTA COMPLETA Y DETALLADA DE CRÉDITOS (77 entradas)
-        const allRolesData = [
-            // --- LIVE ACTION: SERIES Y ESPECIALES ---
-            { character: "Princesa Leia Organa (Vivien Lyra Blair)", title: "Obi-Wan Kenobi", year: "2022", type: "Miniserie Live Action", studio: "Disney+/Lucasfilm" },
-            { character: "Ella misma (Kingston Foster)", title: "Obi-Wan Kenobi: El regreso del Jedi", year: "2022", type: "Documental/Especial", studio: "Disney+" },
-            // --- LIVE ACTION: ZOMBIES FRANCHISE ---
-            { character: "Zoey (Kingston Foster)", title: "Zombies 4: El origen de los vampiros", year: "2025", type: "Película Live Action", studio: "Disney Channel" },
-            { character: "Zoey (Kingston Foster)", title: "Zombies 3", year: "2022", type: "Película Live Action", studio: "Disney Channel" },
-            { character: "Zoey (Kingston Foster)", title: "Zombies 2", year: "2020", type: "Película Live Action", studio: "Disney Channel" },
-            { character: "Zoey (Kingston Foster)", title: "Zombies", year: "2018", type: "Película Live Action", studio: "Disney Channel" },
-            // --- LIVE ACTION: PELÍCULAS (PROTAGÓNICOS/MAYORES) ---
-            { character: "Tally Youngblood (joven) (Sarah Vattano)", title: "Los feos", year: "2024", type: "Película Live Action", studio: "Netflix" },
-            { character: "Princesa Issa (Stella Grace Fitzgerald)", title: "Rebel Moon (Parte dos): La guerrera que deja marcas", year: "2024", type: "Película Live Action", studio: "Netflix" },
-            { character: "Maxine 'Minx' Miller (niña) (Charley Rowan McCain)", title: "MaXXXine", year: "2024", type: "Película Live Action", studio: "A24 / Cine" },
-            { character: "Abigail (Alisha Weir)", title: "Abigail", year: "2024", type: "Película Live Action", studio: "Universal / Cine" },
-            { character: "Sophia Álvarez (London Garza)", title: "Un viaje al corazón", year: "2024", type: "Película Live Action", studio: "Cine Independiente" },
-            { character: "Bryony Furleigh (Alexa Goddall)", title: "Ritos ocultos", year: "2023", type: "Película Live Action", studio: "Cine de Terror" },
-            { character: "Sawyer Harper (Vivien Lyra Blair)", title: "Boogeyman: Tu miedo es real", year: "2023", type: "Película Live Action", studio: "Cine" },
-            { character: "Curly (Florence Bensberg)", title: "Peter Pan y Wendy", year: "2023", type: "Película Live Action", studio: "Disney+" },
-            { character: "Sarah Sanderson (niña) (Juju Journey Brener)", title: "Abracadabra 2", year: "2022", type: "Película Live Action", studio: "Disney+" },
-            { character: "Yelena Belova (niña) (Violet McGraw)", title: "Black Widow", year: "2021", type: "Película Live Action", studio: "Marvel / Disney" },
-            { character: "Hua Xiu (niña) (Elena Askin)", title: "Mulán", year: "2020", type: "Película Live Action", studio: "Disney" },
-            { character: "Amelia (Elizabeth Caro)", title: "Dog Days", year: "2018", type: "Película Live Action", studio: "Cine" },
-            { character: "Chloe", title: "Freaks", year: "2018", type: "Película Live Action", studio: "Cine" },
-            { character: "Nadia", title: "TV Movie (Patrick)", year: "2018", type: "TV Movie Live Action", studio: "Estudios Varios" },
-            // --- LIVE ACTION: PELÍCULAS (VOCES ADICIONALES) ---
-            { character: "Voces adicionales", title: "¡Viva la vida!", year: "2025", type: "Película Live Action", studio: "Estudios Varios" },
-            { character: "Voces adicionales", title: "Sonríe 2", year: "2024", type: "Película Live Action", studio: "Cine" },
-            { character: "Voces adicionales", title: "Fabricante de lágrimas", year: "2024", type: "Película Live Action", studio: "Netflix" },
-            { character: "Voces adicionales", title: "La escuela del bien y del mal", year: "2022", type: "Película Live Action", studio: "Netflix" },
-            { character: "Voces adicionales", title: "Pinocho", year: "2022", type: "Película Live Action", studio: "Estudios Varios" },
-            { character: "Voces adicionales", title: "No respires 2", year: "2021", type: "Película Live Action", studio: "Cine" },
-            { character: "Voces adicionales", title: "Free Guy: Tomando el control", year: "2021", type: "Película Live Action", studio: "Disney" },
-            { character: "Voces adicionales", title: "Jingle Jangle: Una mágica Navidad", year: "2020", type: "Película Live Action", studio: "Netflix" },
-            { character: "Voces adicionales", title: "The Sisters Brothers", year: "2018", type: "Película Live Action", studio: "Cine" },
-            // --- LIVE ACTION: SERIES Y MINISERIES (ESPECÍFICOS) ---
-            { character: "Rika", title: "One Piece", year: "2023", type: "Serie Live Action", studio: "Netflix" },
-            { character: "Alice Creel", title: "Stranger Things", year: "2022", type: "Serie Live Action", studio: "Netflix" },
-            { character: "Varios personajes", title: "Teen Mom: Reunión familiar", year: "2023", type: "Reality Show", studio: "MTV" },
-            { character: "Morgan", title: "Sydney como Max", year: "2019", type: "Serie Live Action", studio: "Disney" },
-            { character: "Lindy", title: "Estación 19", year: "2018", type: "Serie Live Action", studio: "ABC / Disney" },
-            { character: "Flor Medina", title: "Anatomía según Grey", year: "2018", type: "Serie Live Action", studio: "ABC / Disney" },
-            { character: "Lejia (joven)", title: "La cúpula de cristal", year: "2025", type: "Miniserie Live Action", studio: "Estudios Varios" },
-            { character: "Osha Aniseya / Mae Aniseya (joven) (Lauren Brady)", title: "The Acolyte", year: "2024", type: "Miniserie Live Action", studio: "Disney+ / Lucasfilm" },
-            { character: "Charlie (Yuna Bennet)", title: "La señal", year: "2024", type: "Miniserie Live Action", studio: "Netflix" },
-            { character: "Liv Rivera (joven) (Joselyn Picard)", title: "Sigue respirando", year: "2022", type: "Miniserie Live Action", studio: "Netflix" },
-            { character: "Niña en museo (Anouk Christiansen)", title: "Moon Knight", year: "2022", type: "Miniserie Live Action", studio: "Marvel / Disney" },
-            { character: "Hija de Ana (Gabriella Lahoz Thomas)", title: "Hawkeye", year: "2021", type: "Miniserie Live Action", studio: "Marvel / Disney" },
-            { character: "Pang", title: "El mañana y yo", year: "2024", type: "Drama Tailandés", studio: "Estudios Varios" },
-            // --- LIVE ACTION: SERIES Y MINISERIES (VOCES ADICIONALES) ---
-            { character: "Voces adicionales", title: "Los detectives difuntos", year: "2024", type: "Serie Live Action", studio: "Netflix" },
-            { character: "Voces adicionales", title: "Asalto en helicóptero", year: "2024", type: "Miniserie Live Action", studio: "Estudios Varios" },
-            { character: "Voces adicionales", title: "Antracita", year: "2024", type: "Miniserie Live Action", studio: "Netflix" },
-            // --- ANIMACIÓN: SERIES (ESPECÍFICOS) ---
-            { character: "Lara Croft (niña)", title: "Tomb Raider: La leyenda de Lara Croft", year: "2024-presente", type: "Serie Animada", studio: "Netflix" },
-            { character: "Muffin", title: "Pequeñas historias de Bluey", year: "2024-presente", type: "Serie Animada", studio: "Disney / BBC" },
-            { character: "Muffin", title: "Bluey", year: "2020-presente", type: "Serie Animada", studio: "Disney / BBC" },
-            { character: "Miina", title: "Naruto", year: "2024", type: "Anime", studio: "Crunchyroll" },
-            { character: "Dot", title: "Marvel's Hit-Monkey", year: "2024", type: "Serie Animada", studio: "Marvel / Hulu" },
-            { character: "Dizzy (voz provisional) / Dee Dee (voz principal)", title: "Calle Dálmatas 101", year: "2019-2020", type: "Serie Animada", studio: "Disney" },
-            { character: "Katie, Fancy, Missy, Foxie", title: "Bebés Llorones lágrimas mágicas", year: "2019", type: "Serie Animada", studio: "Estudios Varios" },
-            { character: "Casandra (niña)", title: "Enredados otra vez: La serie", year: "2019", type: "Serie Animada", studio: "Disney" },
-            { character: "Peatrice", title: "Nutty Tales", year: "2019", type: "Serie Animada", studio: "Estudios Varios" },
-            { character: "Melissa Chase (niña)", title: "La ley de Milo Murphy", year: "2019", type: "Serie Animada", studio: "Disney" },
-            { character: "Brooke", title: "Grandes héroes: La serie", year: "2018-2021", type: "Serie Animada", studio: "Disney" },
-            // --- ANIMACIÓN: SERIES (VOCES ADICIONALES) ---
-            { character: "Voces adicionales", title: "Ganes o Pierdas", year: "2025", type: "Serie Animada", studio: "Estudios Varios" },
-            { character: "Voces adicionales", title: "Coop y Cami", year: "2018", type: "Serie Animada", studio: "Disney" },
-            { character: "Abigail, Voces adicionales", title: "Muppet Babies", year: "2019", type: "Serie Animada", studio: "Disney" },
-            { character: "Voces adicionales", title: "¡Vamos Luna!", year: "2019", type: "Serie Animada", studio: "Estudios Varios" },
-            // --- ANIMACIÓN: PELÍCULAS (ESPECÍFICOS) ---
-            { character: "Ursa (joven) (Cherami Leigh)", title: "Depredador: Cazador de Asesinos", year: "2025", type: "Película Animada", studio: "Hulu / 20th Century" },
-            { character: "Frida Kahlo (niña)", title: "Hola, Frida", year: "2024", type: "Película Animada", studio: "Estudios Varios" },
-            { character: "Ember Lumen (niña) (Reagan To)", title: "Elementos", year: "2023", type: "Película Animada", studio: "Pixar / Disney" },
-            { character: "Destello Mercader (Juliet Jelenic)", title: "Super Mario Bros.: La película", year: "2023", type: "Película Animada", studio: "Universal / Nintendo" },
-            { character: "Kat Elliot (niña) (Serelle Strickland)", title: "Wendell y Wild", year: "2022", type: "Película Animada", studio: "Netflix" },
-            { character: "Izzy Hawthorne (niña) (Keira Hairston)", title: "Lightyear", year: "2022", type: "Película Animada", studio: "Pixar / Disney" },
-            { character: "Anna (niña) (Mattea Conforti)", title: "Frozen II", year: "2019", type: "Película Animada", studio: "Disney" },
-            // --- ANIMACIÓN: PELÍCULAS (VOCES ADICIONALES) ---
-            { character: "Voces adicionales", title: "Raya y el último dragón", year: "2021", type: "Película Animada", studio: "Disney" },
-            { character: "Voces adicionales", title: "El dragón de la tetera", year: "2021", type: "Película Animada", studio: "Estudios Varios" },
-            { character: "Voces adicionales", title: "Ron da error", year: "2021", type: "Película Animada", studio: "Disney" },
-            { character: "Voces adicionales", title: "Scrooge: Cuento de Navidad", year: "2022", type: "Película Animada", studio: "Disney" },
-            { character: "Voces adicionales", title: "Krakens y sirenas: Conoce a los Gillman", year: "2023", type: "Película Animada", studio: "Universal" },
-            { character: "Voces adicionales", title: "El Rey Mono", year: "2023", type: "Película Animada", studio: "Netflix" },
-            // --- ANIME: SERIES Y PELÍCULAS (ESPECÍFICOS Y AA) ---
-            { character: "Mei", title: "Tougen Anki", year: "2025", type: "Anime", studio: "Estudios Varios" },
-            { character: "Mina", title: "Naruto Shippuden", year: "2025", type: "Anime", studio: "Crunchyroll" },
-            { character: "Kirimi Nekozawa", title: "Ouran High School Host Club", year: "2024-2025", type: "Anime", studio: "Estudios Varios" },
-            { character: "Marie Schneider", title: "Capitán Tsubasa: Junior Youth Arc", year: "2023-2024", type: "Anime", studio: "Estudios Varios" },
-            { character: "Voces adicionales", title: "SHY", year: "2023", type: "Anime", studio: "Crunchyroll" },
-            { character: "Voces adicionales", title: "My Hero Academia: Ahora es tu turno", year: "2024", type: "Película de Anime", studio: "Sony / Cine" },
-            // --- OTRAS PRODUCCIONES (Documentales, Dramas, Videojuegos, Eventos) ---
-            { character: "Tabatha", title: "Queer Eye", year: "2023", type: "Reality Show", studio: "Netflix" },
-            { character: "Voces adicionales", title: "Pixar en la vida real", year: "2019", type: "Corto/Live Action", studio: "Disney+" },
-            { character: "Voces adicionales", title: "La Barbie negra", year: "2023", type: "Documental", studio: "Estudios Varios" },
-            { character: "Voces adicionales", title: "El que no gana no ama", year: "2024", type: "Drama Coreano", studio: "Estudios Varios" },
-            { character: "Voces adicionales", title: "¡Doona!", year: "2023", type: "Drama Coreano", studio: "Netflix" },
-            { character: "Voces adicionales", title: "El beso del destino", year: "2022", type: "Drama Coreano", studio: "Estudios Varios" },
-            { character: "Voces adicionales", title: "Somebody", year: "2022", type: "Drama Coreano", studio: "Netflix" },
-            { character: "Angela y Ellie (Voces Jugables)", title: "Mobile Legends: Bang Bang", year: "2024", type: "Videojuego", studio: "Estudios Varios" },
-            { character: "Muffin (Voz Jugable)", title: "Bluey: El videojuego", year: "2023", type: "Videojuego", studio: "Disney / BBC" },
-            // --- EVENTOS ESPECIALES Y PUBLICIDAD ---
-            { character: "Kingstone Foster", title: "Zombies Halloween Cast Party", year: "2018", type: "Especial de TV", studio: "Disney Channel" },
-            { character: "Callie", title: "Disney's Fairy Tale Weddings", year: "2019", type: "Especial de TV", studio: "Disney Channel" },
-            { character: "Voces adicionales", title: "Espectacular 90 Aniversario de Mickey", year: "2018", type: "Especial de TV", studio: "Disney Channel" },
-            { character: "Voces adicionales", title: "Mickey and the Roadster", year: "2018", type: "Especial de TV", studio: "Disney Channel" },
-            { character: "Canción (Vocalista)", title: "La Sirenita 30 años", year: "2019", type: "Especial Musical", studio: "Disney" },
-            { character: "Varios (Voz comercial)", title: "Promos Disney 'Soy Princesa Siendo Yo'", year: "2017-presente", type: "Publicidad", studio: "Disney" }
-        ];
-
-        let currentFilter = 'Todos';
-        let currentSearch = '';
-
-        /**
-         * Crea una tarjeta de rol en HTML
-         */
-        function createRoleCard(role) {
-            let typeColor;
-            
-            if (role.type.includes('Animada') || role.type.includes('Anime') || role.type.includes('Serie Animada')) {
-                typeColor = 'bg-indigo-600';
-            } else if (role.type.includes('Live Action') || role.type.includes('Miniserie') || role.type.includes('TV Movie') || role.type.includes('Serie Live Action')) {
-                typeColor = 'bg-red-600';
-            } else if (role.type.includes('Videojuego') || role.type.includes('Publicidad')) {
-                typeColor = 'bg-green-600';
-            } else {
-                typeColor = 'bg-gray-600';
-            }
-            
-            const characterText = role.character.includes("Voces adicionales") ? "Voz Adicional (Varios)" : `como ${role.character}`;
-
-            return `
-                <div class="role-card" onclick="showRoleDetail(this, '${role.character}', '${role.title}', '${role.year}', '${role.studio}')">
-                    <div class="card-title">${role.title}</div>
-                    <div class="card-character">${characterText}</div>
-                    <p class="text-sm text-neutral-400">${role.studio}</p>
-                    <div class="card-footer-info">
-                        <span class="text-xs font-semibold text-neutral-400">${role.year}</span>
-                        <span class="badge-type ${typeColor} text-white">${role.type}</span>
-                    </div>
-                </div>
-            `;
-        }
-
-        // Variable para controlar cuántos roles se muestran
-        let rolesDisplayCount = 10;
-        let currentFilteredRoles = [];
-
-        /**
-         * Filtra y renderiza la galería de roles
-         */
-        function renderRoles(isLoadMore = false) {
-            const grid = document.getElementById('roles-grid');
-            const countDisplay = document.getElementById('result-count');
-            const totalRoles = allRolesData.length;
-
-            currentFilteredRoles = allRolesData.filter(role => {
-                let matchesType = false;
-                if (currentFilter === 'Todos') {
-                    matchesType = true;
-                } else if (currentFilter === 'Animacion') {
-                    matchesType = role.type.includes('Animada') || role.type.includes('Anime') || role.type.includes('Serie Animada');
-                } else if (currentFilter === 'LiveAction') {
-                    matchesType = role.type.includes('Live Action') || role.type.includes('Miniserie') || role.type.includes('TV Movie') || role.type.includes('Serie Live Action');
-                } else if (currentFilter === 'Otro') {
-                    matchesType = role.type.includes('Videojuego') || role.type.includes('Publicidad') || role.type.includes('Documental') || role.type.includes('Drama') || role.type.includes('Especial') || role.type.includes('Reality Show');
-                }
-
-                const searchLower = currentSearch.toLowerCase();
-                const matchesSearch = !searchLower ||
-                                      role.character.toLowerCase().includes(searchLower) ||
-                                      role.title.toLowerCase().includes(searchLower) ||
-                                      role.studio.toLowerCase().includes(searchLower);
-
-                return matchesType && matchesSearch;
-            });
-
-            currentFilteredRoles.sort((a, b) => parseInt(b.year.substring(0, 4)) - parseInt(a.year.substring(0, 4)));
-
-            // Resetear el contador solo cuando NO es una carga de más roles
-            if (!isLoadMore) {
-                rolesDisplayCount = 10;
-            }
-
-            if (currentFilteredRoles.length > 0) {
-                const rolesToDisplay = currentFilteredRoles.slice(0, rolesDisplayCount);
-                let html = rolesToDisplay.map(createRoleCard).join('');
-                
-                // Agregar botón "Ver Más" si hay más roles
-                if (currentFilteredRoles.length > rolesDisplayCount) {
-                    html += `
-                        <div class="col-span-full flex justify-center mt-16 mb-8">
-                            <button onclick="loadMoreRoles()" class="relative px-12 py-6 bg-gradient-to-r from-accent-fuchsia via-accent-blue to-accent-fuchsia text-white font-bold text-xl rounded-2xl hover:shadow-2xl hover:shadow-accent-fuchsia/80 transition-all transform hover:scale-110 active:scale-95 border-4 border-accent-fuchsia animate-bounce">
-                                <span style="display: block; font-size: 2rem; margin-bottom: 8px;">🎬</span>
-                                VER MAS ROLES
-                                <br/>
-                                <span class="text-sm font-normal">⭐ ${currentFilteredRoles.length - rolesDisplayCount} mas disponibles ⭐</span>
-                            </button>
-                        </div>
-                    `;
-                }
-                
-                grid.innerHTML = html;
-                countDisplay.textContent = `Mostrando ${Math.min(rolesDisplayCount, currentFilteredRoles.length)} de ${currentFilteredRoles.length} roles encontrados.`;
-            } else {
-                grid.innerHTML = `
-                    <div class="col-span-full text-center py-10">
-                        <svg class="w-16 h-16 mx-auto text-neutral-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                        <p class="text-xl font-semibold text-white/80">No se encontraron roles.</p>
-                        <p class="text-neutral-400">Intenta con otro filtro o término de búsqueda.</p>
-                    </div>
-                `;
-                countDisplay.textContent = `No se encontraron roles.`;
-            }
-        }
-
-        /**
-         * Carga más roles cuando se hace clic en "Ver Más"
-         */
-        function loadMoreRoles() {
-            rolesDisplayCount += 10;
-            renderRoles(true);
-        }
-
-        /**
-         * Maneja el filtro de tipo
-         */
-        function handleTypeFilter(type) {
-            currentFilter = type;
-            
-            document.querySelectorAll('.chip').forEach(chip => {
-                chip.classList.remove('chip-active');
-                chip.setAttribute('aria-pressed', 'false');
-            });
-            const activeChip = document.getElementById(`filter-${type.toLowerCase().replace(/\s/g, '')}`);
-            activeChip.classList.add('chip-active');
-            activeChip.setAttribute('aria-pressed', 'true');
-
-            renderRoles();
-        }
-
-        /**
-         * Maneja la búsqueda
-         */
-        function handleSearchInput(value) {
-            currentSearch = value;
-            renderRoles();
-        }
-
-        /**
-         * Muestra detalles del rol
-         */
-        function showRoleDetail(element, character, title, year, studio) {
-            document.querySelectorAll('.role-card').forEach(card => card.style.borderColor = 'rgba(61, 90, 254, 0.2)');
-            element.style.borderColor = 'var(--color-accent-fuchsia)';
-            console.log(`Detalle del Rol - Título: ${title} | Personaje: ${character} | Año: ${year} | Estudio: ${studio}`);
-        }
-
-        /**
-         * Muestra detalles de la línea de tiempo
-         */
-        function showTimelineDetail(year) {
-            const detailPanel = document.getElementById('timeline-detail');
-            const yearText = document.getElementById('timeline-year');
-            const contentText = document.getElementById('timeline-content');
-
-            const details = {
-                '2015': { title: 'Inicio Formal en Doblaje', content: 'Tras formación intensiva en locución y doblaje, Victoria inicia sus primeros trabajos en voces de ambiente y personajes secundarios infantiles en estudios pequeños, consolidando su técnica en cabina.' },
-                '2019': { title: 'Consolidación en Proyectos Disney (Zombies, Enredados, Bluey)', content: 'Marca un punto de inflexión con la obtención de roles recurrentes y secundarios importantes en series y películas de Disney Channel, incluyendo su primera participación en la franquicia ZOMBIES. Inicia como voz de Muffin en Bluey.' },
-                '2022': { title: 'Expansión a Sci-Fi, Marvel y HBO Max', content: 'Comienza a ser llamada para producciones de alto perfil en géneros más complejos, como Star Wars (Princesa Leia niña), Marvel (Moon Knight, Hawkeye) y series de HBO, demostrando versatilidad en el drama y la ciencia ficción.' },
-                '2024': { title: 'Roles Protagónicos de Alto Impacto y Anime', content: 'Obtiene protagónicos en importantes largometrajes cinematográficos (ABIGAIL, MAXXXINE) y series limitadas (THE ACOLYTE), estableciéndose firmemente en el rango vocal juvenil de prestigio. Expande su trabajo en Anime.' },
-                '2025': { title: 'Proyectos Futuros y Franquicias en Curso', content: 'Lanza grandes proyectos como ZOMBIES 4, Depredador: Cazador de Asesinos y Naruto Shippuden. Continúa con la expansión del rango vocal y roles jugables en Videojuegos.' }
-            };
-
-            const detail = details[year];
-            if (detail) {
-                yearText.textContent = `Hito: ${detail.title} (${year})`;
-                contentText.textContent = detail.content;
-                detailPanel.classList.remove('hidden');
-                detailPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
-        }
-
-        /**
-         * Maneja el envío del formulario de contacto
-         */
-        /**
-         * Maneja el menú hamburguesa
-         */
-        function setupHamburgerMenu() {
-            const hamburger = document.getElementById('hamburger-menu');
-            const mobileMenu = document.getElementById('navbar-menu-mobile');
-
-            if (hamburger) {
-                hamburger.addEventListener('click', () => {
-                    hamburger.classList.toggle('active');
-                    mobileMenu.classList.toggle('active');
-                });
-            }
-
-            // Cerrar menú cuando se hace clic en un enlace
-            const mobileMenuLinks = mobileMenu.querySelectorAll('a');
-            mobileMenuLinks.forEach(link => {
-                link.addEventListener('click', () => {
-                    hamburger.classList.remove('active');
-                    mobileMenu.classList.remove('active');
-                });
-            });
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            renderRoles();
-            showTimelineDetail('2024');
-            setupHamburgerMenu();
-
-            // Contact form handler
-            const contactForm = document.getElementById('contact-form');
-            const formMessage = document.getElementById('form-message');
-
-            if (contactForm) {
-                contactForm.addEventListener('submit', (e) => {
-                    e.preventDefault();
-                    
-                    const name = document.getElementById('name').value;
-                    const email = document.getElementById('email').value;
-                    
-                    // Simulate form submission
-                    formMessage.innerHTML = `<p class="text-green-400 font-semibold">¡Gracias ${name}! Tu mensaje ha sido enviado correctamente. Me pondré en contacto pronto.</p>`;
-                    formMessage.classList.remove('hidden');
-                    
-                    contactForm.reset();
-                    
-                    setTimeout(() => {
-                        formMessage.classList.add('hidden');
-                    }, 5000);
-                });
-            }
-        });
-    </script>
+    <script src="app.js" defer></script>
 </body>
 </html>
-
